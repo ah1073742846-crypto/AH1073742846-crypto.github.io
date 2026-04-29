@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人导航</title>
+    <style>
+        /* 页面基础样式 */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+            padding: 50px;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 40px;
+        }
+
+        /* 图标容器，使用弹性布局实现自动换行 */
+        .icon-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px; /* 图标之间的间距 */
+        }
+
+        /* 每个链接的样式 */
+        .icon-link {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-decoration: none; /* 去掉超链接下划线 */
+            color: #555;
+            padding: 20px;
+            border-radius: 10px;
+            transition: all 0.3s ease; /* 添加平滑过渡动画 */
+        }
+
+        /* 鼠标悬停时的效果 */
+        .icon-link:hover {
+            background-color: #fff;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transform: translateY(-5px); /* 鼠标悬停时轻微上浮 */
+            color: #007BFF; /* 文字颜色变化 */
+        }
+
+        /* 图标图片样式 */
+        .icon-link img {
+            width: 64px;
+            height: 64px;
+            margin-bottom: 10px;
+        }
+
+        /* 图标下方的文字样式 */
+        .icon-link span {
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>我的常用网站</h1>
+
+    <div class="icon-container">
+        <!-- 导航链接 1: 百度 -->
+        <a href="https://www.baidu.com" target="_blank" class="icon-link">
+            <!-- 这里使用了百度的favicon作为示例图标 -->
+            <img src="https://www.baidu.com/favicon.ico" alt="百度图标">
+            <span>百度一下</span>
+        </a>
+
+        <!-- 导航链接 2: 中国政府网 -->
+        <a href="http://www.gov.cn" target="_blank" class="icon-link">
+            <img src="http://www.gov.cn/favicon.ico" alt="中国政府网图标">
+            <span>中国政府网</span>
+        </a>
+
+        <!-- 导航链接 3: 人民网 -->
+        <a href="http://www.people.com.cn" target="_blank" class="icon-link">
+            <img src="http://www.people.com.cn/favicon.ico" alt="人民网图标">
+            <span>人民网</span>
+        </a>
+        
+        <!-- 你可以复制上面的<a>...</a>块来添加更多链接 -->
+    </div>
+
+</body>
+</html>
